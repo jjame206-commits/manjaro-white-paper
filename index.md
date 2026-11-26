@@ -6,7 +6,9 @@
 
 **Solution:** Loading/startup problems appear in four of the ten topics in both the category sample — see TAB1 — and the entity sample—see TAB2—with seven named entities linked to these problems in the category logic tree—see DIA1—and four in the entity logic tree—see DIA2—while AppImage appears across all four problem categories in the entity sample—see TAB2—as illustrated in the entity logic tree—see DIA2.
 
-*Reply counts register discussion activity and may serve as provisional indicators of user interest or support demand. They do not independently establish the frequency, severity, or technical significance of reported problems. The priorities identified in this analysis are therefore candidates for further investigation, not recommendations for resource allocation. Engineering expertise and operational evidence are required to assess their significance and determine appropriate responses.*
+<p style="margin-left: 30px;">
+<em>Reply counts register discussion activity and may serve as provisional indicators of user interest or support demand. They do not independently establish the frequency, severity, or technical significance of reported problems. The priorities identified in this analysis are therefore candidates for further investigation, not recommendations for resource allocation. Engineering expertise and operational evidence are required to assess their significance and determine appropriate responses.</em>
+</p>
 
 ---
 
