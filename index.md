@@ -114,7 +114,3 @@
 ```
 
 > <small><em><strong>DIA2</strong> Relationships between named entities and problem states, derived from the third-party software entity sample, organized according to the smaller of the two sets.</em></small>
-
-The logic tree supports that loading/ startup is the most common problem state, appearing in four topics. Incorrect output/ behaviour appears in three topics—see DIA2, while the remaining topics are classified as crashing or unclear/ unspecified. This logic tree suggests that AppImage-related queries cover a number of problems, with loading/ startup being the most common problem.
-
-Both the category and entity search tables identify loading/ startup as the most frequent problem state. Loading/ startup appears in four of the ten topics in each sample. The category logic tree connects seven named entities to loading/ startup, while the entity logic tree connects four. Together, these findings show that loading/ startup problems involve several applications across both samples.
