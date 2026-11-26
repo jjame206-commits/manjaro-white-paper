@@ -31,7 +31,7 @@
 | 60 | Can't use ImageMagick from Ruby: uhdr lib problem | 7 | 220 | | ImageMagick | Ruby | Loading / startup |
 | 38 | Python module "dbus" not found | 6 | 242 | python | Python | D-Bus | Loading / startup |
 
-**TAB1** Third-Party Software category sample results ranked by number of replies, with named entities and problem states derived from subject lines.
+**TAB1** *Third-Party Software category sample results ranked by number of replies, with named entities and problem states derived from subject lines.*
 
 ~~~
 .
@@ -56,7 +56,7 @@
         └── ThermalRight
 ~~~
 
-**DIA1** Relationships between named entities and problem states, derived from the third-party software category sample, organized according to the smaller of the two sets.
+**DIA1** *Relationships between named entities and problem states, derived from the third-party software category sample, organized according to the smaller of the two sets.*
 
 ---
 
@@ -81,7 +81,7 @@
 | 13 | Openshot 3.0 fails to start | 1 | 911 | appimage | OpenShot 3.0 | | | Loading / startup |
 | 16 | VSCodium AppImage won't launch; symbol lookup error; libgio | 1 | 2610 | qt; appimage | VSCodium | AppImage | | Loading / startup |
 
-**TAB2** Third-Party Software entity sample results ranked by number of replies, with named entities and problem states derived from subject lines.
+**TAB2** *Third-Party Software entity sample results ranked by number of replies, with named entities and problem states derived from subject lines.*
 
 ---
 
@@ -112,4 +112,4 @@
     └── Crashing: AppImage
 ~~~
 
-**DIA2** Relationships between named entities and problem states, derived from the third-party software entity sample, organized according to the smaller of the two sets.
+**DIA2** *Relationships between named entities and problem states, derived from the third-party software entity sample, organized according to the smaller of the two sets.*
