@@ -1,1 +1,1 @@
-# manjaro-white-paper
+# Manjaro White Paper
